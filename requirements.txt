@@ -1,0 +1,26 @@
+BackendPart/
+│
+├── main.py
+├── config.py
+├── database.py
+├── models/
+│   └── user.py
+│
+├── routes/
+│   ├── auth.py
+│   ├── admin.py
+│   ├── user.py
+│
+├── schemas/
+│   └── auth_schema.py
+│
+├── utils/
+│   ├── jwt_utils.py
+│   └── security.py
+│
+└── requirements.txt
+
+
+uvicorn main:app --host 127.0.0.1 --port 5000 --reload
+
+uvicorn main:app --reload
